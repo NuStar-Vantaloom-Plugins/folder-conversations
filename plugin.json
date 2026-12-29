@@ -1,0 +1,15 @@
+{
+  "id": "community.timefiles404.folder-conversations",
+  "name": "文件夹新建会话",
+  "publisher": "Timefiles404",
+  "version": "1.0.0",
+  "license": "GPL-3.0-only",
+  "api": "1.2",
+  "official": false,
+  "summary": "在会话文件夹右键菜单、更多菜单或行尾加号里选智能体并新建会话。",
+  "description": "通过公开接口替换会话侧栏面板，提供可扩展的文件夹菜单与行尾操作，支持空文件夹和嵌套文件夹。停用后恢复原面板。",
+  "category": "chat",
+  "permissions": [],
+  "requires": { "official.conversations": "3.3.6" },
+  "frontend": { "entry": "web/index.mjs", "css": "web/style.css" }
+}
